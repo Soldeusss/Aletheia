@@ -1,2 +1,2 @@
 # Aletheia
-A Ticketing RAG System for IT Help Desk Support
+ A Retrieval-Augmented Generation (RAG) System for IT Support Ticket Analysis and Assistance
