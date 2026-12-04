@@ -216,3 +216,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Additional environment and credential files
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+~$*
+
+# Local database backups
+*.sql.gz
+*.dump
+mysql_backups/
+
+# Hugging Face model cache
+.huggingface/
+.cache/
+
+# Local evaluation attempt logs
+phase3_results/api_attempts.jsonl
