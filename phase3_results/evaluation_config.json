@@ -1,0 +1,9 @@
+{
+  "model": "gemini-3.8-flash",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "prompt_version": "shared_helpdesk_v1",
+  "temperature": 0.2,
+  "top_k": 3,
+  "evaluation_sha256": "d01024d586cbad70954dad41c78c5e9467de96485e44e0c1749253e2472dc260",
+  "index_sha256": "caf8bb9f1cc7462247df40e6cd81b4bc4886eaced361eb23331c33e24ec75ea5"
+}
